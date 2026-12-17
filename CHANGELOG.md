@@ -18,6 +18,9 @@ turns that section into the release's own when it's cut.
   chosen, for each medication on its own: only turn it on if the
   prescriber says doses need a minimum gap. Backups are now format
   version 9; older backups still restore.
+- Nexpill in Dutch (Nederlands). Choose it in Settings → Language, or it
+  follows the phone. A first draft, written with an AI assistant; fixes are
+  welcome on Weblate.
 
 ## [0.10.0] - 2026-11-23
 
