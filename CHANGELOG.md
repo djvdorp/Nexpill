@@ -9,6 +9,11 @@ turns that section into the release's own when it's cut.
 
 ## [Unreleased]
 
+### Added
+- Nexpill in Dutch (Nederlands). Choose it in Settings → Language, or it
+  follows the phone. A first draft, written with an AI assistant; fixes are
+  welcome on Weblate.
+
 ## [0.10.0] - 2026-11-23
 
 ### Added

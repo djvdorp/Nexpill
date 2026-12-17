@@ -14,6 +14,7 @@ const languageNames = {
   'es': 'Español',
   'fr': 'Français',
   'it': 'Italiano',
+  'nl': 'Nederlands',
   // European Portuguese; a Brazilian phone gets it too, rather than English.
   'pt': 'Português (Portugal)',
   'ru': 'Русский',

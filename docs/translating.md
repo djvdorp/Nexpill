@@ -1,7 +1,7 @@
 # Translating Nexpill
 
-Nexpill speaks English, German, Spanish, French, Italian, Portuguese
-(Portugal) and Russian. This is how the words are kept, how to add a language, and what a
+Nexpill speaks English, German, Spanish, French, Italian, Dutch,
+Portuguese (Portugal) and Russian. This is how the words are kept, how to add a language, and what a
 translation has to get right.
 
 ## Where the words are
@@ -134,7 +134,7 @@ Other rules:
 - **Plain and calm**, as in [privacy.md](privacy.md): a tired caregiver at
   3 am. No medical advice, in any language.
 - **"You" the way phone apps say it** in that language, consistently:
-  *tú* in Spanish, *tu* in Italian, *vous* in French, *вы* in Russian, the
+  *tú* in Spanish, *tu* in Italian, *vous* in French, *je* in Dutch, *вы* in Russian, the
   impersonal style usual in European Portuguese, and in German whatever
   Android's own German uses.
 - **Names don't decline.** Medication and person names are typed by the
@@ -150,5 +150,6 @@ Other rules:
 | Spanish | The same, above all the statuses in the table above. |
 | French | The same. |
 | Italian | Reviewed by a native speaker for 0.8.0, except the Coming up screen's words, which are a first draft. |
+| Dutch | A first draft, written with an AI assistant. **Still needs review by a native speaker.** |
 | Portuguese (Portugal) | The same as German. The file is plain `pt`, so Brazilian phones get it too; Brazilian Portuguese would be its own `app_pt_BR.arb`. |
 | Russian | The same as German. Asked for by a user. |
